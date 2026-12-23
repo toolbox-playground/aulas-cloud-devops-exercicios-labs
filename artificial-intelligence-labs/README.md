@@ -15,7 +15,12 @@ Trilha de exercícios práticos para IA.
 - [Lab 009 - Contexto com documentos e uma ferramenta MCP real](labs/lab-009-contexto-documentos-mcp/README.md)
 - [Lab 010 - Runbook como contexto para o agente de IA](labs/lab-010-runbook-assistido-ia/README.md)
 - [Lab 011 - Terraform com agente de IA: plan quebrado e mudança com destruição](labs/lab-011-terraform-troubleshooting-ia/README.md)
+- [Lab 012 - Do pedido ao pull request: API de tarefas com agente de IA](labs/lab-012-api-tarefas-agente-ia/README.md)
 
 ## Módulo 5 do curso "IA para Desenvolvimento e Operação de Software"
 
 Os labs 006 a 011 são a parte prática do curso. Cada README tem o passo a passo completo: subir o ambiente, provocar a falha, abrir o Claude Code ou o Codex, o prompt a enviar e como conferir o resultado.
+
+## Módulo 3 do curso "IA agêntica na prática: Claude Code, Codex e Antigravity do zero"
+
+O lab 012 é a parte prática do módulo 3: do pedido ao plano, implementação com testes, subagente, commit, pull request e CI. A pasta `api-tarefas/` é a solução de referência construída nas aulas.
