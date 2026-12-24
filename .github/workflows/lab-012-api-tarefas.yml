@@ -1,0 +1,20 @@
+name: lab-012 · testes da API de tarefas
+on:
+  pull_request:
+    paths:
+      - 'artificial-intelligence-labs/labs/lab-012-api-tarefas-agente-ia/api-tarefas/**'
+      - '.github/workflows/lab-012-api-tarefas.yml'
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: artificial-intelligence-labs/labs/lab-012-api-tarefas-agente-ia/api-tarefas
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm test
